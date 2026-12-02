@@ -67,7 +67,7 @@ cat > "${LOGROTATE_CONF}" <<EOF
 ${NGINX_LOG_DIR}/*.log {
     create 0640 root root
     daily
-    rotate 1
+    rotate 7
     dateext
     missingok
     notifempty
